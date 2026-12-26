@@ -112,4 +112,32 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/method"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/method"/>
   </url>
+  <url>
+    <loc>https://www.webforhumans.org/install</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/install"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/install"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/install"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/install"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/fr/install</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/install"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/install"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/install"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/install"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/es/install</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/install"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/install"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/install"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/install"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/de/install</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/install"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/install"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/install"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/install"/>
+  </url>
 </urlset>

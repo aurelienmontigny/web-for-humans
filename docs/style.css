@@ -215,3 +215,11 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 .plain li { margin-bottom: .45rem; }
 .links .note { margin-top: .3rem; }   /* where else to find them */
 .files .acts { display: inline-flex; gap: 1.2rem; white-space: nowrap; }   /* subscribe, open */
+
+/* --- install: four steps, and what sits right under a button ---------------------------------------- */
+@media (min-width: 46rem) { .steps.four { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 70rem) { .steps.four { grid-template-columns: repeat(4, 1fr); } }
+.steps code { -webkit-user-select: all; user-select: all; }   /* one click selects the address, ready to copy */
+.under { margin-top: .8rem; }
+.hero.upper > img { object-position: 50% 22%; }   /* this photograph is dark at the top, and bright everywhere else: */
+.hero.upper::after { background: linear-gradient(to top, var(--night) 4%, rgba(8, 10, 19, .8) 42%, rgba(8, 10, 19, .28) 100%), linear-gradient(to bottom, rgba(8, 10, 19, .55), rgba(8, 10, 19, 0) 20%); }   /* so it is dimmed further behind the text */

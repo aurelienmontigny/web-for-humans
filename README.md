@@ -20,7 +20,7 @@ Every category can be switched off, and any site can be allowed, from the extens
 
 - It cannot detect AI-generated text or images that nobody has labelled. It relies on curated lists and on the labels platforms add themselves.
 - It only knows the sites in its lists. Many AI features on other sites are not covered yet.
-- It is on [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/web-for-humans/). It is not on the Chrome Web Store yet: on Chrome it has to be installed by hand (see below).
+- It is on [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/web-for-humans/). It is not on the Chrome Web Store yet: on Chrome it is installed by hand, from the package and the four steps on the [Install page](https://www.webforhumans.org/install).
 - Sites change their pages often, and a rule that works today can stop working next month.
 
 ## Roadmap

@@ -4,7 +4,7 @@
 //        npm run site -- --draft (also shows unchecked accounts, for local preview only)
 //        npm run site -- --local (links keep their .html, so the pages open straight from the folder)
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -19,7 +19,7 @@ const PHOTO = 'https://aurelienvpm.com'; // Aurélien's photography site: photo 
 const PRINTS = `${PHOTO}/salons-tirages`;
 const ext = local ? '.html' : ''; // the host serves /block for block.html; linking there directly saves a redirect on every click
 const LANGS = ['en', 'fr', 'es', 'de']; // the first one is served at the root
-const PAGES = [{ id: 'index', key: 'i', nav: 'c.home' }, { id: 'block', key: 'b', nav: 'c.block' }, { id: 'resources', key: 'r', nav: 'c.resources' }, { id: 'method', key: 'm', nav: 'c.method' }];
+const PAGES = [{ id: 'index', key: 'i', nav: 'c.home' }, { id: 'block', key: 'b', nav: 'c.block' }, { id: 'resources', key: 'r', nav: 'c.resources' }, { id: 'method', key: 'm', nav: 'c.method' }, { id: 'install', key: 'g' }]; // a page without nav is not in the top bar
 
 const read = (p) => readFileSync(join(root, p), 'utf8');
 const readJson = (p) => JSON.parse(read(p));
@@ -55,6 +55,18 @@ for (const set of sets) {
   }
 }
 
+// --- the Chrome package offered on the Install page ---------------------------------------------
+// The Chrome Web Store does not carry the extension yet, so the site hands out the release package itself:
+// the zip `npm run package` wrote for this version. release/ stays on the machine that packaged it; the copy in docs/ is what the host serves.
+const { version } = readJson('package.json');
+const zipName = `web-for-humans-chrome-${version}.zip`;
+const same = (a, b) => existsSync(a) && existsSync(b) && readFileSync(a).equals(readFileSync(b));
+mkdirSync(join(root, 'docs/download'), { recursive: true });
+if (existsSync(join(root, 'release', zipName)) && !same(join(root, 'release', zipName), join(root, 'docs/download', zipName))) copyFileSync(join(root, 'release', zipName), join(root, 'docs/download', zipName));
+if (!existsSync(join(root, 'docs/download', zipName))) throw new Error(`docs/download/${zipName} is missing: run "npm run package", then build the site again`);
+for (const f of readdirSync(join(root, 'docs/download'))) if (f !== zipName) rmSync(join(root, 'docs/download', f)); // one version on offer, never an older one beside it
+const zipKb = Math.round(statSync(join(root, 'docs/download', zipName)).size / 1000);
+
 // --- pages --------------------------------------------------------------------------------------
 // Links to the photography site send this site's address as referrer, and nothing else, so its owner can see where visitors come from.
 const out = (html) => html.replace(/<a href=(['"])(https:\/\/aurelienvpm\.com[^'"]*)\1>/g, '<a href="$2" referrerpolicy="origin">');
@@ -81,7 +93,7 @@ const cleanUrl = (lang, page) => `${SITE}/${dir(lang)}${page === 'index' ? '' : 
 for (const lang of LANGS) {
   const strings = lang === 'en' ? en : readJson(`site/i18n/${lang}.json`);
   const rel = lang === LANGS[0] ? '' : '../'; // path back to the site root, so the pages work from any folder
-  const vars = { root: rel, repo: REPO, issues: `${REPO}/issues`, kofi: KOFI, firefox: FIREFOX, photo: PHOTO, prints: PRINTS, block: `block${ext}`, method: `method${ext}`, resources: `resources${ext}` };
+  const vars = { root: rel, repo: REPO, issues: `${REPO}/issues`, kofi: KOFI, firefox: FIREFOX, photo: PHOTO, prints: PRINTS, block: `block${ext}`, method: `method${ext}`, resources: `resources${ext}`, install: `install${ext}`, zip: `${rel}download/${zipName}`, version, kb: zipKb };
   const t = (key) => {
     let s = strings[key];
     if (s == null) { missing.push(`${lang}: ${key}`); s = en[key] ?? key; }
@@ -169,7 +181,7 @@ ${head(rel)}
     <div class="menus">
       <nav aria-label="Web for Humans">
         <ul>
-${PAGES.map((p) => `          <li${p.id === 'index' ? ' class="home"' : ''}><a href="${href(p.id)}"${p.id === page.id ? ' aria-current="page"' : ''}>${t(p.nav)}</a></li>`).join('\n')}
+${PAGES.filter((p) => p.nav).map((p) => `          <li${p.id === 'index' ? ' class="home"' : ''}><a href="${href(p.id)}"${p.id === page.id ? ' aria-current="page"' : ''}>${t(p.nav)}</a></li>`).join('\n')}
           <li><a href="${KOFI}">${t('c.support')}</a></li>
         </ul>
       </nav>
