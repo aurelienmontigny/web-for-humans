@@ -20,12 +20,12 @@ Every category can be switched off, and any site can be allowed, from the extens
 
 - It cannot detect AI-generated text or images that nobody has labelled. It relies on curated lists and on the labels platforms add themselves.
 - It only knows the sites in its lists. Many AI features on other sites are not covered yet.
-- It is not on the Chrome Web Store or Firefox Add-ons yet. For now it has to be installed by hand (see below).
+- It is on [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/web-for-humans/). It is not on the Chrome Web Store yet: on Chrome it has to be installed by hand (see below).
 - Sites change their pages often, and a rule that works today can stop working next month.
 
 ## Roadmap
 
-1. Publish on the Chrome Web Store and Firefox Add-ons.
+1. Publish on the Chrome Web Store (Firefox Add-ons: done).
 2. Verify and fix the social media rules.
 3. Cover more AI features built into everyday sites (search, shopping, mail, office tools).
 4. Regular rule updates, with a simple way for users to report a rule that broke.

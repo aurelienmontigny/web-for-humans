@@ -14,6 +14,7 @@ const local = process.argv.includes('--local');
 const SITE = 'https://www.webforhumans.org';
 const REPO = 'https://github.com/aurelienmontigny/web-for-humans';
 const KOFI = 'https://ko-fi.com/aurelienmontigny';
+const FIREFOX = 'https://addons.mozilla.org/firefox/addon/web-for-humans/'; // the extension on Firefox Add-ons; Mozilla sends each visitor to the page in their language
 const PHOTO = 'https://aurelienvpm.com'; // Aurélien's photography site: photo credits link to it
 const PRINTS = `${PHOTO}/salons-tirages`;
 const ext = local ? '.html' : ''; // the host serves /block for block.html; linking there directly saves a redirect on every click
@@ -79,7 +80,7 @@ const cleanUrl = (lang, page) => `${SITE}/${dir(lang)}${page === 'index' ? '' : 
 for (const lang of LANGS) {
   const strings = lang === 'en' ? en : readJson(`site/i18n/${lang}.json`);
   const rel = lang === LANGS[0] ? '' : '../'; // path back to the site root, so the pages work from any folder
-  const vars = { root: rel, repo: REPO, issues: `${REPO}/issues`, kofi: KOFI, photo: PHOTO, prints: PRINTS, block: `block${ext}`, method: `method${ext}`, resources: `resources${ext}` };
+  const vars = { root: rel, repo: REPO, issues: `${REPO}/issues`, kofi: KOFI, firefox: FIREFOX, photo: PHOTO, prints: PRINTS, block: `block${ext}`, method: `method${ext}`, resources: `resources${ext}` };
   const t = (key) => {
     let s = strings[key];
     if (s == null) { missing.push(`${lang}: ${key}`); s = en[key] ?? key; }
