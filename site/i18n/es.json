@@ -47,7 +47,6 @@
   "i.ext4_d": "Se ocultan las publicaciones que Instagram, Facebook, Threads, TikTok o Pinterest marcan como hechas con IA.",
   "i.ext4_note": "Experimental: aún sin verificar en los sitios reales.",
   "i.ext_status": "Es un trabajo incipiente, hecho por una sola persona, y su interfaz está en inglés por ahora. Ya está en Firefox Add-ons. En Chrome todavía se instala a mano, hasta que llegue a la Chrome Web Store.",
-  "i.ext_install": "Chrome: instalar desde GitHub",
   "i.ext_firefox": "Añadir a Firefox",
   "i.ext_nosetup": "Bloquear sin instalar nada",
   "i.sup_h": "Mantener las luces encendidas",

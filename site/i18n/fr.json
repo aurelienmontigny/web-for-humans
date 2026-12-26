@@ -45,7 +45,6 @@
   "i.ext4_d": "Les publications qu'Instagram, Facebook, Threads, TikTok ou Pinterest signalent comme créées par IA sont masquées.",
   "i.ext4_note": "Expérimental : pas encore vérifié sur les sites réels.",
   "i.ext_status": "C'est un travail en cours, mené par une seule personne, et son interface est en anglais pour l'instant. L'extension est disponible sur Firefox Add-ons. Sur Chrome, elle s'installe encore à la main, en attendant le Chrome Web Store.",
-  "i.ext_install": "Chrome : installer depuis GitHub",
   "i.ext_firefox": "Ajouter à Firefox",
   "i.ext_nosetup": "Bloquer sans rien installer",
   "i.sup_h": "Garder la lumière allumée",

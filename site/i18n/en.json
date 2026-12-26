@@ -47,7 +47,6 @@
   "i.ext4_d": "Posts that Instagram, Facebook, Threads, TikTok or Pinterest mark as AI-made are hidden.",
   "i.ext4_note": "Experimental: not yet verified on the live sites.",
   "i.ext_status": "It is early work, made by one person, and its interface is in English for now. It is on Firefox Add-ons. On Chrome it still installs by hand, until the Chrome Web Store has it.",
-  "i.ext_install": "Chrome: install from GitHub",
   "i.ext_firefox": "Add to Firefox",
   "i.ext_nosetup": "Block without installing",
   "i.sup_h": "Keeping the lights on",

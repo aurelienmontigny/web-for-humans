@@ -5,7 +5,7 @@
     <p class="say">{{i.say}}</p>
     <div class="actions">
       <a class="button lit" href="{firefox}">{{i.ext_firefox}}</a>
-      <a class="button" href="{repo}#install-from-source">{{i.ext_install}}</a>
+      <a class="button" href="{install}#chrome">{{g.ch_btn}}</a>
       <a class="button" href="{block}">{{i.ext_nosetup}}</a>
     </div>
   </div>
@@ -13,24 +13,6 @@
 </div>
 
 <main id="main">
-  <section id="why">
-    <div class="wrap split">
-      <div class="text">
-        <h2>{{i.why_h}}</h2>
-        <p class="lede">{{i.why_lede}}</p>
-        <p>{{i.why_p1}}</p>
-        <p>{{i.why_p2}}</p>
-        <p>{{i.why_p3}}</p>
-        <p class="sign">Aurélien Montigny</p>
-        <p class="more">{{i.why_more}}</p>
-      </div>
-      <figure>
-        <img src="{root}img/amphisbene.webp" alt="{{a.amph}}" width="1100" height="1650" loading="lazy" decoding="async">
-        <figcaption class="credit">{cap:Amphisbène|Les belles Dystopies|2023}</figcaption>
-      </figure>
-    </div>
-  </section>
-
   <section id="extension">
     <div class="wrap split flip">
       <div class="text">
@@ -38,7 +20,7 @@
         <p class="lede">{{i.ext_lede}}</p>
         <div class="actions">
           <a class="button lit" href="{firefox}">{{i.ext_firefox}}</a>
-          <a class="button" href="{repo}#install-from-source">{{i.ext_install}}</a>
+          <a class="button" href="{install}#chrome">{{g.ch_btn}}</a>
         </div>
         <dl class="rows">
           <div><dt>{{i.ext1_t}}</dt><dd>{{i.ext1_d}}</dd></div>
@@ -54,6 +36,24 @@
       <figure>
         <img src="{root}img/elysee.webp" srcset="{root}img/elysee-700.webp 700w, {root}img/elysee.webp 1100w" sizes="(min-width: 52rem) 28rem, calc(100vw - 3rem)" alt="{{a.ely}}" width="1100" height="1650" loading="lazy" decoding="async">
         <figcaption class="credit">{cap:Elysée|Backroom Colors|2021}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap split">
+      <div class="text">
+        <h2>{{i.why_h}}</h2>
+        <p class="lede">{{i.why_lede}}</p>
+        <p>{{i.why_p1}}</p>
+        <p>{{i.why_p2}}</p>
+        <p>{{i.why_p3}}</p>
+        <p class="sign">Aurélien Montigny</p>
+        <p class="more">{{i.why_more}}</p>
+      </div>
+      <figure>
+        <img src="{root}img/amphisbene.webp" alt="{{a.amph}}" width="1100" height="1650" loading="lazy" decoding="async">
+        <figcaption class="credit">{cap:Amphisbène|Les belles Dystopies|2023}</figcaption>
       </figure>
     </div>
   </section>
