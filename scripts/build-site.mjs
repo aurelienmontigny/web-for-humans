@@ -40,7 +40,8 @@ const sets = [
   { id: 'ai-services', key: 'services', title: 'AI services called by pages', list: domains.apis },
 ];
 const formats = [
-  { ext: 'ublock.txt', key: 'ublock', line: (d) => `||${d}^`, comment: '!' },
+  // Adblock Plus, AdBlock and other blockers built on the same engine refuse a list whose first line is not this header. uBlock Origin and AdGuard skip it.
+  { ext: 'ublock.txt', key: 'ublock', line: (d) => `||${d}^`, comment: '!', first: '[Adblock Plus 2.0]' },
   { ext: 'hosts.txt', key: 'hosts', line: (d) => `0.0.0.0 ${d}`, comment: '#' },
   { ext: 'domains.txt', key: 'domains', line: (d) => d, comment: '#' },
 ];
@@ -50,7 +51,7 @@ for (const set of sets) {
   for (const f of formats) {
     const head = [`Title: Web for Humans - ${set.title}`, `Homepage: ${SITE}/block`, `Last modified: ${today}`, `Entries: ${sorted.length}`, 'License: GPL-3.0-or-later']
       .map((l) => `${f.comment} ${l}`);
-    writeFileSync(join(root, 'docs/lists', `${set.id}.${f.ext}`), [...head, '', ...sorted.map(f.line), ''].join('\n'));
+    writeFileSync(join(root, 'docs/lists', `${set.id}.${f.ext}`), [...(f.first ? [f.first] : []), ...head, '', ...sorted.map(f.line), ''].join('\n'));
   }
 }
 
