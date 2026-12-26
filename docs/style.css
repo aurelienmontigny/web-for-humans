@@ -145,7 +145,7 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
   .nav { animation: nav-in linear both; animation-timeline: scroll(root); animation-range: 0 10rem; }
   @keyframes nav-in { from { background-color: rgba(8, 10, 19, 0); -webkit-backdrop-filter: blur(0); backdrop-filter: blur(0); } }
 }
-@media (max-width: 60rem) {   /* five links and four languages do not fit beside the name: the mark alone leads home */
+@media (max-width: 64rem) {   /* the links, the button and four languages do not fit beside the name: the mark alone leads home */
   .brand span, .nav li.home { display: none; }
   .brand { flex: none; }   /* it must not be squeezed by the links */
   .nav .wrap { flex-wrap: nowrap; gap: .5rem .8rem; }
@@ -223,3 +223,14 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 .under { margin-top: .8rem; }
 .hero.upper > img { object-position: 50% 22%; }   /* this photograph is dark at the top, and bright everywhere else: */
 .hero.upper::after { background: linear-gradient(to top, var(--night) 4%, rgba(8, 10, 19, .8) 42%, rgba(8, 10, 19, .28) 100%), linear-gradient(to bottom, rgba(8, 10, 19, .55), rgba(8, 10, 19, 0) 20%); }   /* so it is dimmed further behind the text */
+
+/* --- the way to the extension, in the bar on every page -------------------------------------------- */
+.nav a.get { flex: none; padding: .34em .75em .4em; background: var(--amber); color: var(--night); white-space: nowrap; }
+.nav a.get:hover { background: #fff; color: var(--night); }
+.get .mini { display: none; }
+@media (max-width: 72rem) { .get .full { display: none; } .get .mini { display: inline; } }   /* the full label only where the bar has room for it */
+@media (max-width: 64rem) { .nav a.get { margin-left: auto; } .nav ul { column-gap: 1.2rem; } }   /* at the right, beside the languages; the links a little closer */
+@media (max-width: 44rem) {   /* phones: the links on one line, the languages and the button on the next */
+  .nav .menus > nav:first-child { flex: 1 0 100%; }
+  .nav a.get { order: 1; }
+}

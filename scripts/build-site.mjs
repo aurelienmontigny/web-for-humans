@@ -19,7 +19,7 @@ const PHOTO = 'https://aurelienvpm.com'; // Aurélien's photography site: photo 
 const PRINTS = `${PHOTO}/salons-tirages`;
 const ext = local ? '.html' : ''; // the host serves /block for block.html; linking there directly saves a redirect on every click
 const LANGS = ['en', 'fr', 'es', 'de']; // the first one is served at the root
-const PAGES = [{ id: 'index', key: 'i', nav: 'c.home' }, { id: 'block', key: 'b', nav: 'c.block' }, { id: 'resources', key: 'r', nav: 'c.resources' }, { id: 'method', key: 'm', nav: 'c.method' }, { id: 'install', key: 'g' }]; // a page without nav is not in the top bar
+const PAGES = [{ id: 'index', key: 'i', nav: 'c.home' }, { id: 'block', key: 'b', nav: 'c.block' }, { id: 'resources', key: 'r', nav: 'c.resources' }, { id: 'method', key: 'm' }, { id: 'install', key: 'g' }]; // a page without nav is not among the links of the top bar: Method is in the footer, Install has its own button
 
 const read = (p) => readFileSync(join(root, p), 'utf8');
 const readJson = (p) => JSON.parse(read(p));
@@ -185,6 +185,7 @@ ${PAGES.filter((p) => p.nav).map((p) => `          <li${p.id === 'index' ? ' cla
           <li><a href="${KOFI}">${t('c.support')}</a></li>
         </ul>
       </nav>
+      <a class="get" href="${href('install')}"${page.id === 'install' ? ' aria-current="page"' : ''}><span class="full">${t('c.get')}</span><span class="mini">${t('c.get_short')}</span></a>
       <nav aria-label="${esc(t('c.langs'))}">
         <ul class="langs">
 ${LANGS.map((l) => `          <li><a href="${rel}${dir(l)}${file}${!dir(l) && !file && !rel ? './' : ''}" lang="${l}" hreflang="${l}" title="${esc(readJson(`site/i18n/${l}.json`)._name)}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a></li>`).join('\n')}

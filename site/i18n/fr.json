@@ -5,6 +5,8 @@
   "c.resources": "Ressources",
   "c.method": "Méthode",
   "c.support": "Soutenir",
+  "c.get": "Installer l'extension",
+  "c.get_short": "Installer",
   "c.langs": "Langue",
   "c.skip": "Aller au contenu",
   "c.onpage": "Sur cette page",
