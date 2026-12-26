@@ -4,8 +4,9 @@
     <h1>Web for Humans</h1>
     <p class="say">{{i.say}}</p>
     <div class="actions">
-      <a class="button lit" href="{block}">{{i.cta1}}</a>
-      <a class="button" href="#extension">{{i.cta2}}</a>
+      <a class="button lit" href="{firefox}">{{i.ext_firefox}}</a>
+      <a class="button" href="{repo}#install-from-source">{{i.ext_install}}</a>
+      <a class="button" href="{block}">{{i.ext_nosetup}}</a>
     </div>
   </div>
   <p class="credit">{cap:Pit Stop|Les belles Dystopies|2023}</p>
@@ -35,6 +36,10 @@
       <div class="text">
         <h2>{{i.ext_h}}</h2>
         <p class="lede">{{i.ext_lede}}</p>
+        <div class="actions">
+          <a class="button lit" href="{firefox}">{{i.ext_firefox}}</a>
+          <a class="button" href="{repo}#install-from-source">{{i.ext_install}}</a>
+        </div>
         <dl class="rows">
           <div><dt>{{i.ext1_t}}</dt><dd>{{i.ext1_d}}</dd></div>
           <div><dt>{{i.ext2_t}}</dt><dd>{{i.ext2_d}}</dd></div>
@@ -43,8 +48,6 @@
         </dl>
         <p class="after-rows">{{i.ext_status}}</p>
         <div class="actions">
-          <a class="button lit" href="{firefox}">{{i.ext_firefox}}</a>
-          <a class="button" href="{repo}#install-from-source">{{i.ext_install}}</a>
           <a class="button" href="{block}#settings">{{i.ext_nosetup}}</a>
         </div>
       </div>
