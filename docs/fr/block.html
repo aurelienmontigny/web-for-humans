@@ -25,7 +25,7 @@
 <link rel="preload" href="../fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=619b214d">
+<link rel="stylesheet" href="../style.css?v=5482100d">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -195,31 +195,53 @@
       <p class="text">Chatbots et générateurs d'images, de vidéos et de voix. 39 entrées, mise à jour le 2026-12-26.</p>
       <ul class="files">
         <li>Bloqueurs de pub <code>https://www.webforhumans.org/lists/ai-tools.ublock.txt</code> <span class="acts"><a href="https://subscribe.adblockplus.org/?location=https%3A%2F%2Fwww.webforhumans.org%2Flists%2Fai-tools.ublock.txt&amp;title=Web%20for%20Humans%20-%20AI%20tool%20websites">S'abonner</a> <a href="../lists/ai-tools.ublock.txt">Ouvrir</a></span></li>
-        <li>hosts <code>https://www.webforhumans.org/lists/ai-tools.hosts.txt</code> <span class="acts"><a href="../lists/ai-tools.hosts.txt">Ouvrir</a></span></li>
-        <li>domaines seuls <code>https://www.webforhumans.org/lists/ai-tools.domains.txt</code> <span class="acts"><a href="../lists/ai-tools.domains.txt">Ouvrir</a></span></li>
       </ul>
       <h3 class="gap">Services d'IA appelés par les pages</h3>
       <p class="text">Les adresses que les pages contactent en arrière-plan pour joindre un fournisseur d'IA. 17 entrées, mise à jour le 2026-12-26.</p>
       <ul class="files">
         <li>Bloqueurs de pub <code>https://www.webforhumans.org/lists/ai-services.ublock.txt</code> <span class="acts"><a href="https://subscribe.adblockplus.org/?location=https%3A%2F%2Fwww.webforhumans.org%2Flists%2Fai-services.ublock.txt&amp;title=Web%20for%20Humans%20-%20AI%20services%20called%20by%20pages">S'abonner</a> <a href="../lists/ai-services.ublock.txt">Ouvrir</a></span></li>
-        <li>hosts <code>https://www.webforhumans.org/lists/ai-services.hosts.txt</code> <span class="acts"><a href="../lists/ai-services.hosts.txt">Ouvrir</a></span></li>
-        <li>domaines seuls <code>https://www.webforhumans.org/lists/ai-services.domains.txt</code> <span class="acts"><a href="../lists/ai-services.domains.txt">Ouvrir</a></span></li>
       </ul>
-      <div class="text">
-        <h3 class="gap">Dans Adblock Plus, AdBlock ou AdGuard</h3>
-        <p>Cliquez sur S'abonner à côté d'une liste et confirmez dans la fenêtre que votre bloqueur ouvre. Si rien ne s'ouvre, collez l'adresse de la liste dans les réglages de listes de filtres du bloqueur, là où il propose d'ajouter une liste par URL.</p>
-        <h3>Dans uBlock Origin</h3>
-        <p>Ouvrez son tableau de bord, allez dans Listes de filtres, puis Importer tout en bas, et collez l'adresse de la ligne Bloqueurs de pub.</p>
-        <p>Dans uBlock Origin, S'abonner ne fait rien sur ce site : il ne réagit à ces liens que sur quelques sites, et celui-ci n'en fait pas partie. Le lien fonctionne en revanche depuis la <a href='https://github.com/aurelienmontigny/web-for-humans#subscribe-to-the-lists'>page GitHub du projet</a>.</p>
-        <h3>Sur tout un réseau</h3>
-        <p>Pi-hole, AdGuard Home et la plupart des DNS filtrants acceptent les versions hosts ou domaines seuls.</p>
-        <h3 class="gap">Des listes faites par d'autres</h3>
-        <p>Pour ce que les nôtres ne couvrent pas. Nous n'avons pas écrit ces listes et nous ne les vérifions pas : leurs auteurs décident de ce qui y entre, et c'est à eux qu'il faut signaler une erreur.</p>
-        <dl class="others">
-          <div><dt>EasyList – AI Widgets</dt><dd>Déjà présente dans uBlock Origin, mais désactivée. Dans son tableau de bord, ouvrez Listes de filtres, cherchez-la dans la rubrique des nuisances (Annoyances) et cochez-la. Elle masque les encarts « demander à l'IA » et les résumés par IA que les sites ajoutent à leurs propres pages.</dd></div>
-          <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>Une liste tenue par laylavish et des bénévoles : plus d'un millier de sites qui publient des images générées, retirés des résultats d'images de Google, Bing et DuckDuckGo. Pour uBlock Origin et uBlacklist. Sa page propose un lien d'abonnement en un clic.</dd></div>
-          <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>Masque les fonctions IA intégrées aux grands sites, comme les résumés de YouTube, les résumés d'avis d'Amazon, Reddit Answers ou les boutons Grok, ainsi que les publications que ces sites signalent comme générées par IA. Pour uBlock Origin et AdGuard.</dd></div>
-        </dl>
+      <div class="group">
+        <details>
+          <summary>Dans Adblock Plus, AdBlock ou AdGuard <span>Un clic sur S'abonner</span></summary>
+          <div class="inside">
+            <p>Cliquez sur S'abonner à côté d'une liste et confirmez dans la fenêtre que votre bloqueur ouvre. Si rien ne s'ouvre, collez l'adresse de la liste dans les réglages de listes de filtres du bloqueur, là où il propose d'ajouter une liste par URL.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Dans uBlock Origin <span>À la main, depuis son tableau de bord</span></summary>
+          <div class="inside">
+            <p>Ouvrez son tableau de bord, allez dans Listes de filtres, puis Importer tout en bas, et collez l'adresse de la ligne Bloqueurs de pub.</p>
+            <p>Dans uBlock Origin, S'abonner ne fait rien sur ce site : il ne réagit à ces liens que sur quelques sites, et celui-ci n'en fait pas partie. Le lien fonctionne en revanche depuis la <a href='https://github.com/aurelienmontigny/web-for-humans#subscribe-to-the-lists'>page GitHub du projet</a>.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Sur tout un réseau <span>Pi-hole, AdGuard Home, DNS filtrants : les fichiers hosts et domaines seuls</span></summary>
+          <div class="inside wide">
+            <p>Pi-hole, AdGuard Home et la plupart des DNS filtrants acceptent les versions hosts ou domaines seuls.</p>
+            <h3>Sites d'outils IA</h3>
+            <ul class="files">
+              <li>hosts <code>https://www.webforhumans.org/lists/ai-tools.hosts.txt</code> <span class="acts"><a href="../lists/ai-tools.hosts.txt">Ouvrir</a></span></li>
+              <li>domaines seuls <code>https://www.webforhumans.org/lists/ai-tools.domains.txt</code> <span class="acts"><a href="../lists/ai-tools.domains.txt">Ouvrir</a></span></li>
+            </ul>
+            <h3>Services d'IA appelés par les pages</h3>
+            <ul class="files">
+              <li>hosts <code>https://www.webforhumans.org/lists/ai-services.hosts.txt</code> <span class="acts"><a href="../lists/ai-services.hosts.txt">Ouvrir</a></span></li>
+              <li>domaines seuls <code>https://www.webforhumans.org/lists/ai-services.domains.txt</code> <span class="acts"><a href="../lists/ai-services.domains.txt">Ouvrir</a></span></li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Des listes faites par d'autres <span>EasyList – AI Widgets, Huge AI Blocklist, Stevo's AI Blocklist</span></summary>
+          <div class="inside">
+            <p>Pour ce que les nôtres ne couvrent pas. Nous n'avons pas écrit ces listes et nous ne les vérifions pas : leurs auteurs décident de ce qui y entre, et c'est à eux qu'il faut signaler une erreur.</p>
+            <dl class="others">
+              <div><dt>EasyList – AI Widgets</dt><dd>Déjà présente dans uBlock Origin, mais désactivée. Dans son tableau de bord, ouvrez Listes de filtres, cherchez-la dans la rubrique des nuisances (Annoyances) et cochez-la. Elle masque les encarts « demander à l'IA » et les résumés par IA que les sites ajoutent à leurs propres pages.</dd></div>
+              <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>Une liste tenue par laylavish et des bénévoles : plus d'un millier de sites qui publient des images générées, retirés des résultats d'images de Google, Bing et DuckDuckGo. Pour uBlock Origin et uBlacklist. Sa page propose un lien d'abonnement en un clic.</dd></div>
+              <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>Masque les fonctions IA intégrées aux grands sites, comme les résumés de YouTube, les résumés d'avis d'Amazon, Reddit Answers ou les boutons Grok, ainsi que les publications que ces sites signalent comme générées par IA. Pour uBlock Origin et AdGuard.</dd></div>
+            </dl>
+          </div>
+        </details>
       </div>
     </div>
   </section>

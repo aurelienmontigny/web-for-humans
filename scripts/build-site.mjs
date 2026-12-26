@@ -106,11 +106,17 @@ for (const lang of LANGS) {
 
   // The link Adblock Plus, AdBlock and AdGuard catch on any site to offer a subscription. uBlock Origin only catches it on a few sites, GitHub among them.
   const subscribe = (set, f) => `https://subscribe.adblockplus.org/?location=${encodeURIComponent(`${SITE}/lists/${set.id}.${f.ext}`)}&title=${encodeURIComponent(`Web for Humans - ${set.title}`)}`;
+  const fileRow = (set, f) => `<li>${t(`b.fmt_${f.key}`)} <code>${SITE}/lists/${set.id}.${f.ext}</code> <span class="acts">${f.first ? `<a href="${esc(subscribe(set, f))}">${t('b.sub')}</a> ` : ''}<a href="${rel}lists/${set.id}.${f.ext}">${t('b.open')}</a></span></li>`;
+  // On the page itself: the blocker format of each list, with its Subscribe link. The hosts and plain domain versions are for whole networks, and wait in that panel.
   const sitesHtml = sets.map((set) => `      <h3 class="gap">${t(`b.set_${set.key}_t`)}</h3>
       <p class="text">${t(`b.set_${set.key}_d`)} ${fill(t('b.entries'), { n: set.list.length, date: today })}</p>
       <ul class="files">
-${formats.map((f) => `        <li>${t(`b.fmt_${f.key}`)} <code>${SITE}/lists/${set.id}.${f.ext}</code> <span class="acts">${f.first ? `<a href="${esc(subscribe(set, f))}">${t('b.sub')}</a> ` : ''}<a href="${rel}lists/${set.id}.${f.ext}">${t('b.open')}</a></span></li>`).join('\n')}
+${formats.filter((f) => f.first).map((f) => `        ${fileRow(set, f)}`).join('\n')}
       </ul>`).join('\n');
+  const netHtml = sets.map((set) => `            <h3>${t(`b.set_${set.key}_t`)}</h3>
+            <ul class="files">
+${formats.filter((f) => !f.first).map((f) => `              ${fileRow(set, f)}`).join('\n')}
+            </ul>`).join('\n');
 
   const byPlatform = Object.entries(platforms).map(([id, p]) => ({ id, ...p, rows: shown.filter((a) => a.platform === id) }));
   const reason = (a) => esc(fill(t({ product: 'b.reason_product', division: 'b.reason_division' }[a.kind] ?? 'b.reason_company'), { name: a.name, owner: a.owner }));
@@ -153,7 +159,7 @@ ${resources.helpFr.map((h) => `          <div><dt>${contact(h)}</dt><dd>${t(`r.h
   for (const page of PAGES) {
     const file = page.id === 'index' ? '' : `${page.id}${ext}`;
     const href = (id) => (id === 'index' ? './' : `${id}${ext}`);
-    const body = render(read(`site/templates/${page.id}.html`)).replace('{accounts}', accountsHtml).replace('{sites}', sitesHtml).replace('{creators}', creatorsHtml).replace('{guides}', guidesHtml).replace('{tools}', toolsHtml);
+    const body = render(read(`site/templates/${page.id}.html`)).replace('{accounts}', accountsHtml).replace('{sites}', sitesHtml).replace('{netfiles}', netHtml).replace('{creators}', creatorsHtml).replace('{guides}', guidesHtml).replace('{tools}', toolsHtml);
     const alternates = [...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${cleanUrl(l, page.id)}">`),
       `<link rel="alternate" hreflang="x-default" href="${cleanUrl(LANGS[0], page.id)}">`].join('\n');
     const html = `<!doctype html>

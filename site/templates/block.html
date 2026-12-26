@@ -39,21 +39,38 @@
       <h2>{{b.web_h}}</h2>
       <p class="lede text">{{b.web_lede}}</p>
 {sites}
-      <div class="text">
-        <h3 class="gap">{{b.abp_h}}</h3>
-        <p>{{b.abp_p}}</p>
-        <h3>{{b.ub_h}}</h3>
-        <p>{{b.ub_p}}</p>
-        <p>{{b.ub_one}}</p>
-        <h3>{{b.net_h}}</h3>
-        <p>{{b.net_p}}</p>
-        <h3 class="gap">{{b.oth_h}}</h3>
-        <p>{{b.oth_p}}</p>
-        <dl class="others">
-          <div><dt>EasyList – AI Widgets</dt><dd>{{b.oth_easy}}</dd></div>
-          <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>{{b.oth_huge}}</dd></div>
-          <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>{{b.oth_stevo}}</dd></div>
-        </dl>
+      <div class="group">
+        <details>
+          <summary>{{b.abp_h}} <span>{{b.abp_s}}</span></summary>
+          <div class="inside">
+            <p>{{b.abp_p}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>{{b.ub_h}} <span>{{b.ub_s}}</span></summary>
+          <div class="inside">
+            <p>{{b.ub_p}}</p>
+            <p>{{b.ub_one}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>{{b.net_h}} <span>{{b.net_s}}</span></summary>
+          <div class="inside wide">
+            <p>{{b.net_p}}</p>
+{netfiles}
+          </div>
+        </details>
+        <details>
+          <summary>{{b.oth_h}} <span>EasyList – AI Widgets, Huge AI Blocklist, Stevo's AI Blocklist</span></summary>
+          <div class="inside">
+            <p>{{b.oth_p}}</p>
+            <dl class="others">
+              <div><dt>EasyList – AI Widgets</dt><dd>{{b.oth_easy}}</dd></div>
+              <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>{{b.oth_huge}}</dd></div>
+              <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>{{b.oth_stevo}}</dd></div>
+            </dl>
+          </div>
+        </details>
       </div>
     </div>
   </section>

@@ -234,3 +234,8 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
   .nav .menus > nav:first-child { flex: 1 0 100%; }
   .nav a.get { order: 1; }
 }
+
+/* --- block: how to use the lists, in closed panels under them ---------------------------------------- */
+.files + .group { margin-top: 2.5rem; }
+.inside.wide { max-width: none; }
+.inside .files { margin: .2rem 0 .8rem; padding-left: 0; }
