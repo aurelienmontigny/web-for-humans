@@ -1,6 +1,6 @@
 {
   "_comment": "People, guides and tools linked from the Resources page. One line of description per entry lives in site/i18n (key r.e_<id>). Creators are grouped by the language they publish in, tools by what they are for. helpFr is shown on the French page only: the French contacts that stand in for the American helplines named in the guides (descriptions in fr.json, key r.h_<id>).",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "creatorGroups": [
     "cre_en",
     "cre_fr"
@@ -11,7 +11,8 @@
     "work",
     "site",
     "leave",
-    "local"
+    "local",
+    "fun"
   ],
   "entries": [
     {
@@ -61,6 +62,19 @@
       "name": "Naomi Brockwell",
       "work": "NBTV",
       "url": "https://www.nbtv.media/"
+    },
+    {
+      "id": "maddy",
+      "group": "cre_en",
+      "name": "Cyb3r Maddy",
+      "work": "cyb3rmaddy",
+      "url": "https://www.instagram.com/cyb3rmaddy",
+      "more": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@cyb3rmaddy"
+        }
+      ]
     },
     {
       "id": "ploum",
@@ -178,6 +192,12 @@
       "group": "local",
       "name": "LM Studio",
       "url": "https://lmstudio.ai/"
+    },
+    {
+      "id": "slopsans",
+      "group": "fun",
+      "name": "Slop Sans",
+      "url": "https://www.mixfont.com/experiments/slop-sans"
     },
     {
       "id": "reset",

@@ -212,6 +212,7 @@
   "r.g_leave": "Weg von den großen Plattformen",
   "r.g_local": "KI auf dem eigenen Rechner",
   "r.g_local_p": "Wenn du KI nutzt, kann sie auf deinem Computer laufen: ohne Konto, und nichts, was du tippst, verlässt das Gerät. Das klärt nicht, wie diese Modelle trainiert wurden, aber deine Daten und dein Geld bleiben zu Hause.",
+  "r.g_fun": "Zum Schmunzeln",
   "r.tool_lists": "Die Blocklisten, unsere und die von anderen, stehen auf der Seite <a href='{block}#sites'>Blockieren</a>.",
   "r.rule_h": "Wie diese Seite entsteht",
   "r.rule1": "Die Stimmen stehen hier für das, was sie unter eigenem Namen veröffentlichen. Sie zu nennen heißt nicht, allem zuzustimmen, was sie sagen.",
@@ -230,6 +231,7 @@
   "r.e_merchant": "Ein Newsletter über KI, Arbeit und Macht, geschrieben für die, die es abbekommen.",
   "r.e_jordan": "Ein Musiker, der seine Experimente filmt, darunter ein Verfahren, das Musikdateien für KI-Modelle unlesbar macht. Auf YouTube.",
   "r.e_brockwell": "Videos über Privatsphäre und digitale Rechte, mit Schritt-für-Schritt-Anleitungen, auch für KI auf dem eigenen Computer.",
+  "r.e_maddy": "Setzt sich nach eigenen Worten gegen Überwachung ein. Auf Instagram.",
   "r.e_ploum": "Lionel Dricot, Schriftsteller und Dozent: freie Software, das Web ohne Netz und ein nüchterner Blick auf KI. Schreibt auch auf Englisch.",
   "r.e_gee": "Satirische Comics, Audiokolumnen und Texte von einem promovierten Informatiker, der zeichnet.",
   "r.e_derrac": "Schreibt und unterrichtet, damit Menschen das Digitale gut genug verstehen, um es zu kritisieren und zu verändern.",
@@ -249,5 +251,6 @@
   "r.e_jan": "Eine kostenlose, quelloffene Desktop-App für offene Modelle. Sie kann sich auch mit Online-Diensten verbinden: Du musst das nicht.",
   "r.e_ollama": "Lässt offene Modelle auf Mac, Windows und Linux laufen. Das Unternehmen verkauft auch Cloud-Tarife: Der lokale Teil ist kostenlos.",
   "r.e_lmstudio": "Eine Desktop-App mit vollständiger Oberfläche für lokale Modelle. Sie bietet auch Cloud-Dienste an: Die lokalen Modelle genügen.",
+  "r.e_slopsans": "Eine kostenlose Schrift von Mixfont, gemacht, um „wie eine KI zu gestalten“. Ein Witz mit Hintergedanken: Jeder Buchstabe wurde von Hand gezeichnet und geprüft. Freie Lizenz (Open Font License).",
   "e.back": "Zurück zur Startseite"
 }

@@ -208,6 +208,7 @@
   "r.g_leave": "Quitter les grandes plateformes",
   "r.g_local": "L'IA sur sa propre machine",
   "r.g_local_p": "Si vous utilisez l'IA, elle peut tourner sur votre ordinateur : pas de compte, et rien de ce que vous tapez ne quitte la machine. Cela ne règle pas la question de l'entraînement de ces modèles, mais vos données et votre argent restent chez vous.",
+  "r.g_fun": "Pour sourire",
   "r.tool_lists": "Les listes de blocage, les nôtres et celles des autres, sont sur la page <a href='{block}#sites'>Bloquer</a>.",
   "r.rule_h": "Comment cette page est faite",
   "r.rule1": "Les créateurs sont ici pour ce qu'ils publient sous leur nom. Les citer ne veut pas dire que nous sommes d'accord avec tout ce qu'ils disent.",
@@ -238,6 +239,7 @@
   "r.e_merchant": "Une lettre sur l'IA, le travail et le pouvoir, écrite pour ceux qui sont du mauvais côté de la machine.",
   "r.e_jordan": "Un musicien qui filme ses expériences, dont une manière de rendre des fichiers audio illisibles pour les modèles d'IA. Sur YouTube.",
   "r.e_brockwell": "Des vidéos sur la vie privée et les droits numériques, avec des pas-à-pas, dont l'IA qui tourne sur votre propre ordinateur.",
+  "r.e_maddy": "Milite contre la surveillance, selon ses propres mots. Sur Instagram.",
   "r.e_ploum": "Lionel Dricot, écrivain et enseignant : logiciel libre, web hors ligne, et l'IA regardée sans emballement. Écrit aussi en anglais.",
   "r.e_gee": "Des BD satiriques, des chroniques audio et des textes, par un docteur en informatique qui dessine.",
   "r.e_derrac": "Il écrit et enseigne pour que chacun comprenne assez le numérique pour le critiquer et le transformer.",
@@ -257,5 +259,6 @@
   "r.e_jan": "Une application de bureau gratuite et libre pour faire tourner des modèles ouverts. Elle peut aussi se brancher sur des services en ligne : rien ne vous y oblige.",
   "r.e_ollama": "Fait tourner des modèles ouverts sur Mac, Windows et Linux. L'entreprise vend aussi des offres cloud : la partie locale est gratuite.",
   "r.e_lmstudio": "Une application de bureau avec une vraie interface pour les modèles locaux. Elle propose aussi des services cloud : les modèles locaux suffisent.",
+  "r.e_slopsans": "Une police gratuite de Mixfont, faite pour « designer comme une IA ». Une blague qui a du fond : chaque lettre a été dessinée et vérifiée à la main. Licence libre (Open Font License).",
   "e.back": "Retour à l'accueil"
 }

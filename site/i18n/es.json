@@ -212,6 +212,7 @@
   "r.g_leave": "Dejar las grandes plataformas",
   "r.g_local": "La IA en tu propio equipo",
   "r.g_local_p": "Si usas IA, puede funcionar en tu ordenador: sin cuenta, y nada de lo que escribes sale del equipo. Eso no resuelve cómo se entrenaron esos modelos, pero tus datos y tu dinero se quedan en casa.",
+  "r.g_fun": "Para sonreír",
   "r.tool_lists": "Las listas de bloqueo, las nuestras y las de otros, están en la página <a href='{block}#sites'>Bloquear</a>.",
   "r.rule_h": "Cómo se hace esta página",
   "r.rule1": "Los creadores están aquí por lo que publican con su nombre. Citarlos no significa que estemos de acuerdo con todo lo que dicen.",
@@ -230,6 +231,7 @@
   "r.e_merchant": "Un boletín sobre IA, trabajo y poder, escrito para quienes están al otro lado de la máquina.",
   "r.e_jordan": "Un músico que graba sus experimentos, entre ellos una forma de volver ilegibles los archivos de música para los modelos de IA. En YouTube.",
   "r.e_brockwell": "Vídeos sobre privacidad y derechos digitales, con guías paso a paso, incluida la IA que funciona en tu propio ordenador.",
+  "r.e_maddy": "Activista contra la vigilancia, en sus propias palabras. En Instagram.",
   "r.e_ploum": "Lionel Dricot, escritor y profesor: software libre, la web sin conexión y la IA mirada sin entusiasmos. También escribe en inglés.",
   "r.e_gee": "Cómics satíricos, crónicas de audio y textos, de un doctor en informática que dibuja.",
   "r.e_derrac": "Escribe y enseña para que la gente entienda lo digital lo bastante como para criticarlo y transformarlo.",
@@ -249,5 +251,6 @@
   "r.e_jan": "Una aplicación de escritorio gratuita y de código abierto para ejecutar modelos abiertos. También puede conectarse a servicios en línea: nada te obliga.",
   "r.e_ollama": "Ejecuta modelos abiertos en Mac, Windows y Linux. La empresa también vende planes en la nube: la parte local es gratuita.",
   "r.e_lmstudio": "Una aplicación de escritorio con una interfaz completa para modelos locales. También ofrece servicios en la nube: con los modelos locales basta.",
+  "r.e_slopsans": "Una tipografía gratuita de Mixfont, hecha para «diseñar como una IA». Una broma con fondo: cada letra se dibujó y se revisó a mano. Licencia libre (Open Font License).",
   "e.back": "Volver al inicio"
 }
