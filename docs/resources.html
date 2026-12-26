@@ -25,7 +25,7 @@
 <link rel="preload" href="fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=5482100d">
+<link rel="stylesheet" href="style.css?v=955c83cd">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -72,6 +72,7 @@
     <div class="wrap">
       <h2>Creators</h2>
       <p class="lede text">They publish under their own name, in English or in French. Each link goes to their home, not to a single piece.</p>
+      <div class="cols">
       <div class="text">
         <h3 class="gap">In English</h3>
         <dl class="others links">
@@ -90,6 +91,7 @@
           <div><dt><a href="https://grisebouille.net/">Gee</a> <span class="work">Grise Bouille</span></dt><dd>Satirical comics, audio columns and texts by a computer scientist who draws.</dd></div>
           <div><dt><a href="https://louisderrac.com/">Louis Derrac</a></dt><dd>Writes and teaches so that people understand digital technology well enough to criticise it and change it.</dd></div>
         </dl>
+      </div>
       </div>
     </div>
   </section>
@@ -113,58 +115,74 @@
     <div class="wrap">
       <h2>Tools</h2>
       <p class="lede text">Free to use, and most of them open source. Where the maker also sells something, the entry says so.</p>
-      <div class="text">
-        <h3 class="gap">Cleaner browsing</h3>
+      <div class="cols folds">
+        <div class="fold">
+          <details><summary><h3>Cleaner browsing</h3> <span>uBlock Origin, uBlacklist, Slop Evader, Alerte sur les sites GenAI</span></summary></details>
+          <div class="inside">
         <dl class="others links">
           <div><dt><a href="https://github.com/gorhill/uBlock">uBlock Origin</a></dt><dd>The content blocker that the lists on the Block page plug into. Free and open source.</dd></div>
           <div><dt><a href="https://github.com/iorate/ublacklist">uBlacklist</a></dt><dd>Keeps the sites you choose out of Google's results. For Chrome, Firefox and Edge.</dd></div>
           <div><dt><a href="https://tegabrain.com/Slop-Evader">Slop Evader</a></dt><dd>By the artist Tega Brain. Limits Google results to pages published before 30 November 2022, the day ChatGPT came out. For Chrome and Firefox.</dd></div>
           <div><dt><a href="https://next.ink/260035/alerte-sur-les-sites-genai-disponible-sur-safari-et-recense-20-000-sites-aux-contenus-ia/">Alerte sur les sites GenAI</a> <span class="tag">FR</span></dt><dd>By the French outlet Next. Warns you when you land on one of more than 20,000 French-language sites whose articles are AI-generated without saying so. For Chrome, Firefox and Safari.</dd></div>
         </dl>
-      </div>
-      <div class="text">
-        <h3 class="gap">Finding pages made by people</h3>
+          </div>
+        </div>
+        <div class="fold">
+          <details><summary><h3>Finding pages made by people</h3> <span>Marginalia Search, Kagi Small Web</span></summary></details>
+          <div class="inside">
         <dl class="others links">
           <div><dt><a href="https://marginalia-search.com/">Marginalia Search</a></dt><dd>An independent search engine that favours non-commercial sites with something to read. No AI, and it says so.</dd></div>
           <div><dt><a href="https://kagi.com/smallweb">Kagi Small Web</a></dt><dd>A feed of recent posts from personal blogs, independent video channels and webcomics.</dd></div>
         </dl>
-      </div>
-      <div class="text">
-        <h3 class="gap">Protecting your work</h3>
+          </div>
+        </div>
+        <div class="fold">
+          <details><summary><h3>Protecting your work</h3> <span>Glaze, Nightshade</span></summary></details>
+          <div class="inside">
         <dl class="others links">
           <div><dt><a href="https://glaze.cs.uchicago.edu/">Glaze</a></dt><dd>From the University of Chicago. Alters an image so that AI models cannot learn to imitate its style.</dd></div>
           <div><dt><a href="https://nightshade.cs.uchicago.edu/whatis.html">Nightshade</a></dt><dd>From the same lab. Alters images so that a model trained on them without consent learns the wrong things.</dd></div>
         </dl>
-      </div>
-      <div class="text">
-        <h3 class="gap">If you run a website</h3>
+          </div>
+        </div>
+        <div class="fold">
+          <details><summary><h3>If you run a website</h3> <span>Anubis, ai.robots.txt</span></summary></details>
+          <div class="inside">
         <dl class="others links">
           <div><dt><a href="https://anubis.techaro.lol/">Anubis</a></dt><dd>A gate placed in front of a website that turns scraper bots away.</dd></div>
           <div><dt><a href="https://github.com/ai-robots-txt/ai.robots.txt">ai.robots.txt</a></dt><dd>The community list of AI crawlers. This site's own robots.txt is built from it.</dd></div>
         </dl>
-      </div>
-      <div class="text">
-        <h3 class="gap">Leaving the big platforms</h3>
+          </div>
+        </div>
+        <div class="fold">
+          <details><summary><h3>Leaving the big platforms</h3> <span>Dégooglisons Internet, Privacy Guides</span></summary></details>
+          <div class="inside">
         <dl class="others links">
           <div><dt><a href="https://degooglisons-internet.org/fr/">Dégooglisons Internet</a> <span class="tag">FR</span></dt><dd>By the French non-profit Framasoft: free alternatives to the big platforms' services, funded by donations.</dd></div>
           <div><dt><a href="https://www.privacyguides.org/en/">Privacy Guides</a></dt><dd>A volunteer-run guide to privacy tools: browsers, mail, messaging and the rest.</dd></div>
         </dl>
-      </div>
-      <div class="text">
-        <h3 class="gap">AI on your own machine</h3>
-        <p>If you do use AI, it can run on your own computer: no account, and nothing you type leaves the machine. That does not settle how those models were trained, but your data and your money stay at home.</p>
+          </div>
+        </div>
+        <div class="fold">
+          <details><summary><h3>AI on your own machine</h3> <span>llama.cpp, Jan, Ollama, LM Studio</span></summary></details>
+          <div class="inside">
+            <p>If you do use AI, it can run on your own computer: no account, and nothing you type leaves the machine. That does not settle how those models were trained, but your data and your money stay at home.</p>
         <dl class="others links">
           <div><dt><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a></dt><dd>The open-source engine underneath many local AI apps. For people at ease with a terminal.</dd></div>
           <div><dt><a href="https://jan.ai/">Jan</a></dt><dd>A free, open-source desktop app for running open models. It can also connect to online services: nothing obliges you to.</dd></div>
           <div><dt><a href="https://ollama.com/">Ollama</a></dt><dd>Runs open models on Mac, Windows and Linux. The company also sells cloud plans: the local part is free.</dd></div>
           <div><dt><a href="https://lmstudio.ai/">LM Studio</a></dt><dd>A desktop app with a full interface for local models. It also offers cloud services: the local models are enough.</dd></div>
         </dl>
-      </div>
-      <div class="text">
-        <h3 class="gap">For a laugh</h3>
+          </div>
+        </div>
+        <div class="fold">
+          <details><summary><h3>For a laugh</h3> <span>Slop Sans</span></summary></details>
+          <div class="inside">
         <dl class="others links">
           <div><dt><a href="https://www.mixfont.com/experiments/slop-sans">Slop Sans</a></dt><dd>A free typeface by Mixfont, made to “design like an AI”. A joke with a point: every letter was drawn and checked by hand. Open Font License.</dd></div>
         </dl>
+          </div>
+        </div>
       </div>
       <p class="text after-rows">The blocklists, ours and other people's, are on the <a href='block#sites'>Block page</a>.</p>
     </div>

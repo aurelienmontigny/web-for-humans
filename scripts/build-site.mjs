@@ -142,14 +142,22 @@ ${resources.entries.filter((e) => e.group === g).map(row).join('\n')}
         <h3 class="gap">${t(`r.g_${g}`)}</h3>${en[`r.g_${g}_p`] ? `\n        <p>${t(`r.g_${g}_p`)}</p>` : ''}
 ${rows(g)}
       </div>`;
-  const creatorsHtml = [...resources.creatorGroups].sort((a, b) => (b === `cre_${lang}`) - (a === `cre_${lang}`)).map(group).join('\n');
-  const toolsHtml = resources.toolGroups.map(group).join('\n');
+  // A group that a narrow screen shows closed. The <details> holds only the title: what it opens is the block right after it,
+  // so a wide screen can show every group open, in two columns, whatever the state of the switch.
+  const fold = (g) => `        <div class="fold">
+          <details><summary><h3>${t(`r.g_${g}`)}</h3> <span>${resources.entries.filter((e) => e.group === g).map((e) => esc(e.name)).join(', ')}</span></summary></details>
+          <div class="inside">${en[`r.g_${g}_p`] ? `\n            <p>${t(`r.g_${g}_p`)}</p>` : ''}
+${rows(g)}
+          </div>
+        </div>`;
+  const creatorsHtml = `      <div class="cols">\n${[...resources.creatorGroups].sort((a, b) => (b === `cre_${lang}`) - (a === `cre_${lang}`)).map(group).join('\n')}\n      </div>`;
+  const toolsHtml = `      <div class="cols folds">\n${resources.toolGroups.map(fold).join('\n')}\n      </div>`;
   // The guides name American helplines. The French page gives the French contacts instead; the numbers can be dialled from a phone.
   const contact = (h) => (h.url ? `<a href="${esc(h.url)}">${esc(h.name)}</a>` : h.tel ? `<a href="tel:${h.tel}">${esc(h.name)}</a>` : esc(h.name));
   const helpHtml = lang !== 'fr' ? '' : `
-      <div class="text">
+      <div>
         <h3 class="gap">${t('r.help_h')}</h3>
-        <dl class="others links">
+        <dl class="others links pair">
 ${resources.helpFr.map((h) => `          <div><dt>${contact(h)}</dt><dd>${t(`r.h_${h.id}`)}</dd></div>`).join('\n')}
         </dl>
         <p class="credit">${t('r.help_note')}</p>

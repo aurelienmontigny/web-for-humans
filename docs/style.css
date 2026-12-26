@@ -239,3 +239,24 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 .files + .group { margin-top: 2.5rem; }
 .inside.wide { max-width: none; }
 .inside .files { margin: .2rem 0 .8rem; padding-left: 0; }
+
+/* --- resources: groups side by side on a wide screen, tool groups closed on a narrow one --------------- */
+.fold > details, .fold > details:last-of-type { border: 0; }
+.fold summary h3 { display: inline; margin: 0; font: inherit; letter-spacing: inherit; color: inherit; }
+.fold .inside { max-width: none; }
+@media not all and (min-width: 52rem) {
+  .folds { margin-top: 1.75rem; border-bottom: 1px solid var(--line); }
+  .fold { border-top: 1px solid var(--line); }
+  .fold > details:not([open]) + .inside { display: none; }
+}
+@media (min-width: 52rem) {
+  .cols { columns: 2; column-gap: clamp(2rem, 6vw, 5rem); margin-top: 2.25rem; }
+  .cols > * { break-inside: avoid; margin-bottom: 2.25rem; }
+  .cols h3.gap { margin-top: 0; }
+  .fold summary { padding: 0; margin-bottom: .3em; cursor: auto; pointer-events: none; font: 500 1.6rem/1 var(--display); letter-spacing: .01em; color: var(--amber); }   /* a plain heading here: every group is open */
+  .fold summary::after { content: none; }
+  .fold summary span { display: none; }
+  .fold .inside { padding: 0; }
+  .pair { columns: 2; column-gap: clamp(2rem, 6vw, 5rem); }
+  .pair > div { break-inside: avoid; }
+}
