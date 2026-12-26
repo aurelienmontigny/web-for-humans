@@ -92,10 +92,12 @@ for (const lang of LANGS) {
     .replace(/\{cap:([^|}]+)\|([^|}]+)\|([^}]+)\}/g, (_, title, series, year) => `<a href="${PHOTO}">${esc(fill(t('c.cap'), { title, series, year }))}</a>`)
     .replace(/\{\{([\w.]+)\}\}/g, (_, key) => t(key));
 
+  // The link Adblock Plus, AdBlock and AdGuard catch on any site to offer a subscription. uBlock Origin only catches it on a few sites, GitHub among them.
+  const subscribe = (set, f) => `https://subscribe.adblockplus.org/?location=${encodeURIComponent(`${SITE}/lists/${set.id}.${f.ext}`)}&title=${encodeURIComponent(`Web for Humans - ${set.title}`)}`;
   const sitesHtml = sets.map((set) => `      <h3 class="gap">${t(`b.set_${set.key}_t`)}</h3>
       <p class="text">${t(`b.set_${set.key}_d`)} ${fill(t('b.entries'), { n: set.list.length, date: today })}</p>
       <ul class="files">
-${formats.map((f) => `        <li>${t(`b.fmt_${f.key}`)} <code>${SITE}/lists/${set.id}.${f.ext}</code> <a href="${rel}lists/${set.id}.${f.ext}">${t('b.open')}</a></li>`).join('\n')}
+${formats.map((f) => `        <li>${t(`b.fmt_${f.key}`)} <code>${SITE}/lists/${set.id}.${f.ext}</code> <span class="acts">${f.first ? `<a href="${esc(subscribe(set, f))}">${t('b.sub')}</a> ` : ''}<a href="${rel}lists/${set.id}.${f.ext}">${t('b.open')}</a></span></li>`).join('\n')}
       </ul>`).join('\n');
 
   const byPlatform = Object.entries(platforms).map(([id, p]) => ({ id, ...p, rows: shown.filter((a) => a.platform === id) }));

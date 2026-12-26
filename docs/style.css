@@ -180,7 +180,7 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 }
 .files code { -webkit-user-select: all; user-select: all; }   /* one click selects the whole address, ready to copy */
 @media (min-width: 52rem) {   /* label, address and link on one line */
-  .files li { display: grid; grid-template-columns: 9rem minmax(0, 1fr) auto; gap: 1.5rem; align-items: baseline; }
+  .files li { display: grid; grid-template-columns: 10rem minmax(0, 1fr) auto; gap: 1.5rem; align-items: baseline; }
   .files code { margin: 0; }
 }
 
@@ -214,3 +214,4 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 .plain { margin: 0 0 1.1em; padding-left: 1.2rem; }
 .plain li { margin-bottom: .45rem; }
 .links .note { margin-top: .3rem; }   /* where else to find them */
+.files .acts { display: inline-flex; gap: 1.2rem; white-space: nowrap; }   /* subscribe, open */
