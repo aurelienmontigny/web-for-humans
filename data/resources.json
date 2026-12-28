@@ -1,6 +1,6 @@
 {
   "_comment": "People, guides and tools linked from the Resources page. One line of description per entry lives in site/i18n (key r.e_<id>). Creators are grouped by the language they publish in, tools by what they are for. helpFr is shown on the French page only: the French contacts that stand in for the American helplines named in the guides (descriptions in fr.json, key r.h_<id>).",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "creatorGroups": [
     "cre_en",
     "cre_fr"
@@ -10,6 +10,7 @@
     "find",
     "work",
     "site",
+    "poison",
     "leave",
     "local",
     "fun"
@@ -139,12 +140,6 @@
       "url": "https://glaze.cs.uchicago.edu/"
     },
     {
-      "id": "nightshade",
-      "group": "work",
-      "name": "Nightshade",
-      "url": "https://nightshade.cs.uchicago.edu/whatis.html"
-    },
-    {
       "id": "anubis",
       "group": "site",
       "name": "Anubis",
@@ -155,6 +150,25 @@
       "group": "site",
       "name": "ai.robots.txt",
       "url": "https://github.com/ai-robots-txt/ai.robots.txt"
+    },
+    {
+      "id": "poisonvideo",
+      "group": "poison",
+      "name": "Fight Against Surveillance. Poison Your Data",
+      "work": "Cyb3r Maddy",
+      "url": "https://www.youtube.com/watch?v=PrhaOBbxUIw"
+    },
+    {
+      "id": "nightshade",
+      "group": "poison",
+      "name": "Nightshade",
+      "url": "https://nightshade.cs.uchicago.edu/whatis.html"
+    },
+    {
+      "id": "poisonfountain",
+      "group": "poison",
+      "name": "Poison Fountain",
+      "url": "https://rnsaffn.com/poison3/"
     },
     {
       "id": "degoogle",

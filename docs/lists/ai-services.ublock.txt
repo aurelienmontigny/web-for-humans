@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Web for Humans - AI services called by pages
 ! Homepage: https://www.webforhumans.org/block
-! Last modified: 2026-12-26
+! Last modified: 2026-12-28
 ! Entries: 17
 ! License: GPL-3.0-or-later
 
